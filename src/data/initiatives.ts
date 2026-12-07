@@ -13,4 +13,10 @@ export const initiatives = [
     description:
       "A prize competition for terminal software, open to anyone who wants to build a CLI or TUI app.",
   },
+  {
+    name: "10% Pledge",
+    code: "https://github.com/frectonz/pledge.frectonz.et",
+    url: "https://pledge.frectonz.et",
+    description: "Where my Giving What We Can pledge goes, month by month.",
+  },
 ];
