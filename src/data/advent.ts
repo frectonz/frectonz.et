@@ -19,4 +19,9 @@ export const advent = [
     days: 12,
     code: "https://github.com/frectonz/advent_of_code_2025",
   },
+  {
+    year: "2026",
+    days: 3,
+    code: "https://github.com/frectonz/advent_of_code_2026",
+  },
 ];
